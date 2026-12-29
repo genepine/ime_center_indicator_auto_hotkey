@@ -1,6 +1,21 @@
 #Requires AutoHotkey v2.0
 #SingleInstance Force
 
+; セキュリティ方針
+; ・キー入力の記録、クリップボードの参照はしません(IMEの状態のみ参照)
+; ・ネットワーク通信、ファイルの書き込み、レジストリの変更はしません
+; ・通常の権限で実行します(管理者として実行すると終了します)
+#Warn
+
+KeyHistory 0    ; AutoHotkeyのキー履歴を無効化
+ListLines 0     ; 実行行の履歴を無効化
+
+; 不要な権限で動かさないよう、管理者としての実行は中止する
+if A_IsAdmin {
+    MsgBox "管理者権限は不要です。通常のユーザーとして実行してください。"
+    ExitApp
+}
+
 box := Gui("+AlwaysOnTop -Caption +ToolWindow +E0x20")
 box.BackColor := "222222"
 box.SetFont("s48 cWhite", "Meiryo UI")
