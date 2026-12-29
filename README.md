@@ -9,7 +9,7 @@ Windowsの新しいMicrosoft IMEで入力モードを切り替えたとき、画
 
 ## 使い方
 
-1. AutoHotkey v2 をインストールします。
+1. [AutoHotkey](https://www.autohotkey.com/) **v2** をインストールします。
 2. `ime_center.ahk` をダブルクリックします。
 3. IMEを切り替えると、メインモニターの中央にモードが表示されます。
 
